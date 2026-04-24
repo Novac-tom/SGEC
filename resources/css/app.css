@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+
+@theme {
+  --color-prefecture: #1e4d8c;
+  --color-prefecture-dark: #1a3a6b;
+  --color-prefecture-light: #2563b0;
+  --color-benin-gold: #f59e0b;
+  --color-benin-green: #16a085;
+}
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
